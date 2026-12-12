@@ -1,0 +1,193 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-12T18:58:27+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-12T18:58:27+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000056 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000056 --output ./derivatives bash './code/run.sh' '.' '000056' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000056/draft/dandiset.yaml?versionId=MTgSOFNkNwoXKAuuk.79Xg39QXnwgwgf'"...
+2026-12-12T18:58:27+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000056 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse12/sub-Mouse12_ses-Mouse12-120806_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse12/sub-Mouse12_ses-Mouse12-120807_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse12/sub-Mouse12_ses-Mouse12-120808_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse12/sub-Mouse12_ses-Mouse12-120809_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse12/sub-Mouse12_ses-Mouse12-120810_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130129_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130130_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130201_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130202_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse17/sub-Mouse17_ses-Mouse17-130204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse20/sub-Mouse20_ses-Mouse20-130514_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse20/sub-Mouse20_ses-Mouse20-130515_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse20/sub-Mouse20_ses-Mouse20-130516_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse20/sub-Mouse20_ses-Mouse20-130517_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse20/sub-Mouse20_ses-Mouse20-130520_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse24/sub-Mouse24_ses-Mouse24-131213_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse24/sub-Mouse24_ses-Mouse24-131216_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse24/sub-Mouse24_ses-Mouse24-131217_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse24/sub-Mouse24_ses-Mouse24-131218_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140123_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140124_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140129_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140130_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140131_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140203_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140204_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140205_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse25/sub-Mouse25_ses-Mouse25-140206_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140310_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140311_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140312_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140313_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140314_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140317_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse28/sub-Mouse28_ses-Mouse28-140318_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse32/sub-Mouse32_ses-Mouse32-140820_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000056/sub-Mouse32/sub-Mouse32_ses-Mouse32-140822_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 42)
+Registered 42 of 42 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000056 (--missing-file-content=stream, -J 8) ===
+2026-12-12 18:58:35,283 [    INFO] Validating 42 files
+2026-12-12 18:58:50,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:50,076 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:50,566 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:50,684 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:50,848 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:51,017 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:51,065 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:51,316 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 18:58:52,148 [    INFO] [1/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130514_behavior+ecephys.nwb: OK
+2026-12-12 18:58:53,175 [    INFO] [2/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130515_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:58:54,612 [    INFO] [3/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130516_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:58:56,229 [    INFO] [4/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130517_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:58:59,429 [    INFO] [5/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130520_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:59:00,588 [    INFO] [6/42] sub-Mouse32/sub-Mouse32_ses-Mouse32-140820_behavior+ecephys.nwb: OK
+2026-12-12 18:59:13,958 [    INFO] [7/42] sub-Mouse32/sub-Mouse32_ses-Mouse32-140822_behavior+ecephys.nwb: OK
+2026-12-12 18:59:18,423 [    INFO] [8/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120807_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:59:22,271 [    INFO] [9/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130131_behavior+ecephys.nwb: OK
+2026-12-12 18:59:22,948 [    INFO] [10/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130204_behavior+ecephys.nwb: OK
+2026-12-12 18:59:25,205 [    INFO] [11/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130125_behavior+ecephys.nwb: OK
+2026-12-12 18:59:26,783 [    INFO] [12/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120810_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:59:28,707 [    INFO] [13/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130128_behavior+ecephys.nwb: OK
+2026-12-12 18:59:29,126 [    INFO] [14/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120806_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:59:31,227 [    INFO] [15/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120808_behavior+ecephys.nwb: 1 issue
+2026-12-12 18:59:35,564 [    INFO] [16/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130130_behavior+ecephys.nwb: OK
+2026-12-12 18:59:38,979 [    INFO] [17/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130201_behavior+ecephys.nwb: OK
+2026-12-12 18:59:56,523 [    INFO] [18/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120809_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:06,100 [    INFO] [19/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140129_behavior+ecephys.nwb: OK
+2026-12-12 19:00:08,764 [    INFO] [20/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140204_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:09,781 [    INFO] [21/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140124_behavior+ecephys.nwb: OK
+2026-12-12 19:00:10,007 [    INFO] [22/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140131_behavior+ecephys.nwb: OK
+2026-12-12 19:00:10,057 [    INFO] [23/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140123_behavior+ecephys.nwb: OK
+2026-12-12 19:00:12,754 [    INFO] [24/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130203_behavior+ecephys.nwb: OK
+2026-12-12 19:00:14,357 [    INFO] [25/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140128_behavior+ecephys.nwb: OK
+2026-12-12 19:00:14,747 [    INFO] [26/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130202_behavior+ecephys.nwb: OK
+2026-12-12 19:00:15,035 [    INFO] [27/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130129_behavior+ecephys.nwb: OK
+2026-12-12 19:00:23,491 [    INFO] [28/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140206_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:23,525 [    INFO] [29/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131213_behavior+ecephys.nwb: OK
+2026-12-12 19:00:23,644 [    INFO] [30/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140203_behavior+ecephys.nwb: OK
+2026-12-12 19:00:23,965 [    INFO] [31/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140205_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:25,682 [    INFO] [32/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131217_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:26,437 [    INFO] [33/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140130_behavior+ecephys.nwb: OK
+2026-12-12 19:00:27,325 [    INFO] [34/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131218_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:27,465 [    INFO] [35/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131216_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:41,430 [    INFO] [36/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140310_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:45,079 [    INFO] [37/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140318_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:45,348 [    INFO] [38/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140314_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:45,896 [    INFO] [39/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140311_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:47,519 [    INFO] [40/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140317_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:49,707 [    INFO] [41/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140312_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:50,504 [    INFO] [42/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140313_behavior+ecephys.nwb: 1 issue
+2026-12-12 19:00:51,991 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 64
+By severity:
+  WARNING: 22
+  INFO: 42
+By validator:
+  dandi: 42
+  nwbinspector: 22
+By standard:
+  DANDI-LAYOUT: 42
+  N/A: 22
+2026-12-12 19:00:51,992 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-18.58.32Z-4067.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-12 19:00:52,873 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.00.52Z-14996.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000056/000056/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000056/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-12T19:00:55+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000056 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000056 --output ./derivatives bash './code/run.sh' '.' '000056' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000056/draft/dandiset.yaml?versionId=MTgSOFNkNwoXKAuuk.79Xg39QXnwgwgf'
+Log files location: ./logs/duct_
+Wall Clock Time: 148.719 sec
+Memory Peak Usage (RSS): 3.2 GB
+Memory Average Usage (RSS): 2.4 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 131.1 GB
+Memory Peak Percentage: 18.40%
+Memory Average Percentage: 13.84%
+CPU Peak Usage: 462.70%
+Average CPU Usage: 319.50%
+
