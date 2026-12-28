@@ -1,0 +1,175 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0002679
+  name: anterodorsal nucleus of thalamus
+  schemaKey: Anatomy
+- identifier: http://purl.obolibrary.org/obo/UBERON_0035971
+  name: postsubiculum
+  schemaKey: Anatomy
+access:
+- contactPoint:
+    email: petersen.peter@gmail.com
+    schemaKey: ContactPoint
+  schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Peyrache, Adrien; Lacroix, Marie M; Petersen, Peter; Buzsáki, György (2026)
+  Internally organized mechanisms of the head direction sense (Version draft) [Data
+  set]. DANDI Archive. https://dandiarchive.org/dandiset/000056/draft
+contributor:
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: New York University Langone Medical Center
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  email: adrien.peyrache@mcgill.ca
+  identifier: 0000-0001-9708-309X
+  includeInCitation: true
+  name: Peyrache, Adrien
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0001-9472-5106
+  includeInCitation: true
+  name: Lacroix, Marie M
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: New York University Langone Medical Center
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0002-2092-4791
+  includeInCitation: true
+  name: Petersen, Peter
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/005dvqh91
+    name: New York University Langone Medical Center
+    schemaKey: Affiliation
+  - identifier: https://ror.org/0190ak572
+    name: New York University
+    schemaKey: Affiliation
+  identifier: 0000-0002-3100-4800
+  includeInCitation: true
+  name: Buzsáki, György
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- affiliation:
+  - identifier: https://ror.org/01d74sk53
+    name: CatalystNeuro
+    schemaKey: Affiliation
+  identifier: 0000-0002-0829-4790
+  includeInCitation: false
+  name: Baker, Cody
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- awardNumber: R01MH054671
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01MH102840
+  identifier: https://ror.org/04xeg9z08
+  includeInCitation: false
+  name: National Institute of Mental Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: U01NS090526
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: K99NS086915
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS034994
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R01NS074015
+  identifier: https://ror.org/01s5ya894
+  includeInCitation: false
+  name: National Institute of Neurological Disorders and Stroke
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+dateCreated: '2021-01-25T20:20:10.836000+00:00'
+description: The head-direction (HD) system functions as a compass, with member neurons
+  robustly increasing their firing rates when the animal's head points in a specific
+  direction. HD neurons may be driven by peripheral sensors or, as computational models
+  postulate, internally generated (attractor) mechanisms. We addressed the contributions
+  of stimulus-driven and internally generated activity by recording ensembles of HD
+  neurons in the antero-dorsal thalamic nucleus and the post-subiculum of mice by
+  comparing their activity in various brain states. The temporal correlation structure
+  of HD neurons was preserved during sleep, characterized by a 60°-wide correlated
+  neuronal firing (activity packet), both within and across these two brain structures.
+  During rapid eye movement sleep, the spontaneous drift of the activity packet was
+  similar to that observed during waking and accelerated tenfold during slow-wave
+  sleep. These findings demonstrate that peripheral inputs impinge on an internally
+  organized network, which provides amplification and enhanced precision of the HD
+  signal.
+ethicsApproval: []
+id: DANDI:000056/draft
+identifier: DANDI:000056
+keywords:
+- Head direction cells
+- Attractor network
+- Thalamocortical circuit
+- Sleep
+- Anterodorsal thalamic nucleus
+- Spatial Navigation
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000056/versions/draft/assets/
+name: Internally organized mechanisms of the head direction sense
+relatedResource:
+- identifier: doi:10.1038/nn.3968
+  name: Internally organized mechanisms of the head direction sense
+  relation: dcite:IsDescribedBy
+  repository: Nature Neuroscience
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://www.nature.com/articles/nn.3968
+- name: Conversion code (catalystneuro/buzsaki-lab-to-nwb)
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/buzsaki-lab-to-nwb
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/000056/draft
+version: draft
+wasGeneratedBy: []
