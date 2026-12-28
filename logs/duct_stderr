@@ -1,0 +1,74 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-28 17:05:15,722 [    INFO] Validating 42 files
+2026-12-28 17:05:25,598 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:25,656 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:25,785 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:26,225 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:26,470 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:26,509 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:27,055 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:27,056 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-28 17:05:28,400 [    INFO] [1/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140206_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:28,928 [    INFO] [2/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140205_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:29,652 [    INFO] [3/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140129_behavior+ecephys.nwb: OK
+2026-12-28 17:05:31,634 [    INFO] [4/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140204_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:31,778 [    INFO] [5/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140128_behavior+ecephys.nwb: OK
+2026-12-28 17:05:31,873 [    INFO] [6/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140124_behavior+ecephys.nwb: OK
+2026-12-28 17:05:31,971 [    INFO] [7/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140123_behavior+ecephys.nwb: OK
+2026-12-28 17:05:33,100 [    INFO] [8/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140131_behavior+ecephys.nwb: OK
+2026-12-28 17:05:35,114 [    INFO] [9/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140203_behavior+ecephys.nwb: OK
+2026-12-28 17:05:38,374 [    INFO] [10/42] sub-Mouse25/sub-Mouse25_ses-Mouse25-140130_behavior+ecephys.nwb: OK
+2026-12-28 17:05:51,346 [    INFO] [11/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140318_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:51,850 [    INFO] [12/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140310_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:52,580 [    INFO] [13/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140314_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:53,468 [    INFO] [14/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120806_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:54,357 [    INFO] [15/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120807_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:54,379 [    INFO] [16/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120810_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:05:54,661 [    INFO] [17/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120808_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:05,909 [    INFO] [18/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140317_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:07,790 [    INFO] [19/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140311_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:09,099 [    INFO] [20/42] sub-Mouse32/sub-Mouse32_ses-Mouse32-140822_behavior+ecephys.nwb: OK
+2026-12-28 17:06:09,731 [    INFO] [21/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140312_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:10,681 [    INFO] [22/42] sub-Mouse28/sub-Mouse28_ses-Mouse28-140313_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:19,904 [    INFO] [23/42] sub-Mouse12/sub-Mouse12_ses-Mouse12-120809_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:24,287 [    INFO] [24/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130125_behavior+ecephys.nwb: OK
+2026-12-28 17:06:28,516 [    INFO] [25/42] sub-Mouse32/sub-Mouse32_ses-Mouse32-140820_behavior+ecephys.nwb: OK
+2026-12-28 17:06:32,716 [    INFO] [26/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130203_behavior+ecephys.nwb: OK
+2026-12-28 17:06:33,930 [    INFO] [27/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130204_behavior+ecephys.nwb: OK
+2026-12-28 17:06:34,243 [    INFO] [28/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130131_behavior+ecephys.nwb: OK
+2026-12-28 17:06:34,312 [    INFO] [29/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130201_behavior+ecephys.nwb: OK
+2026-12-28 17:06:34,359 [    INFO] [30/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130202_behavior+ecephys.nwb: OK
+2026-12-28 17:06:35,564 [    INFO] [31/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130129_behavior+ecephys.nwb: OK
+2026-12-28 17:06:38,372 [    INFO] [32/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130128_behavior+ecephys.nwb: OK
+2026-12-28 17:06:38,728 [    INFO] [33/42] sub-Mouse17/sub-Mouse17_ses-Mouse17-130130_behavior+ecephys.nwb: OK
+2026-12-28 17:06:39,203 [    INFO] [34/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130514_behavior+ecephys.nwb: OK
+2026-12-28 17:06:40,075 [    INFO] [35/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130515_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:40,184 [    INFO] [36/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130520_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:40,489 [    INFO] [37/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130516_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:41,063 [    INFO] [38/42] sub-Mouse20/sub-Mouse20_ses-Mouse20-130517_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:42,022 [    INFO] [39/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131217_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:42,957 [    INFO] [40/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131213_behavior+ecephys.nwb: OK
+2026-12-28 17:06:44,947 [    INFO] [41/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131218_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:45,369 [    INFO] [42/42] sub-Mouse24/sub-Mouse24_ses-Mouse24-131216_behavior+ecephys.nwb: 1 issue
+2026-12-28 17:06:47,084 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 64
+By severity:
+  WARNING: 22
+  INFO: 42
+By validator:
+  dandi: 42
+  nwbinspector: 22
+By standard:
+  DANDI-LAYOUT: 42
+  N/A: 22
+2026-12-28 17:06:47,084 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.05.14Z-3784.log
+2026-12-28 17:06:47,956 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.28-17.06.47Z-14662.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
